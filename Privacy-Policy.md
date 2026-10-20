@@ -1,28 +1,87 @@
+Stingers Hub Privacy Policy
+
+Last updated: 21 October 2026
+
+1. About Stingers Hub
+
+Stingers Hub is an app developed for the Brunswick Stingers volleyball club to help members stay informed about club activities, training sessions, tournaments, fixtures and team lineups.
+
+We aim to minimise the personal information used by the app and use it only for purposes related to club participation and organisation.
+
 2. Information Used by the App
 
-Stingers Hub uses limited information to support Brunswick Stingers club activities:
+Stingers Hub uses the following information:
 
 * Full names to identify club members.
 * Training schedules to display upcoming training sessions.
-* Game and tournament information to display fixtures, schedules and match details.
+* Game and tournament information to display fixtures, schedules and relevant match details.
 * Team lineups to show player selections and team arrangements.
 
-The app is designed for Brunswick Stingers members and does not intentionally collect unrelated personal information through its core features.
+Stingers Hub does not intentionally collect additional personal information such as home addresses, phone numbers, financial information or precise location data through its core features.
 
-5. Access to and Disclosure of Information
+3. How Information Is Used
 
-Stingers Hub is intended exclusively for Brunswick Stingers members. Access to the app and its club-related information is restricted to authorised users.
+Information is used exclusively to support the operation of Stingers Hub and Brunswick Stingers club activities.
 
-Member names, fixtures, training schedules and team lineups are provided for club-related purposes and are not intended for public access.
+This includes displaying member names, communicating training schedules, presenting upcoming fixtures and tournaments, and making team lineups available to relevant users.
 
-We do not sell personal information or use it for targeted advertising. Information may be processed by Firebase, Cloudflare and their supporting infrastructure providers as necessary to operate the app.
+We do not use this information for targeted advertising, commercial profiling or selling personal information.
 
-We take reasonable steps to restrict access to authorised users. However, access restrictions depend on the app’s authentication, database permissions and security configuration.
+4. Data Storage and Service Providers
 
-8. Privacy of Junior Members
+Stingers Hub uses third-party technology services to operate and store information:
 
-Stingers Hub may be used by members under the age of 18. The app is intended to display only the information needed to support their participation in club activities.
+* Firebase (Google): Provides app-related backend functionality, where configured.
+* Cloudflare D1: Provides database storage for information used by the app.
 
-Parents or guardians may contact the Brunswick Stingers club administrators with questions or requests concerning a junior member’s information.
+These providers process or store information as required to deliver their services. Depending on the services and configuration used, technical information such as IP addresses, request logs or diagnostic data may also be processed by the underlying platforms.
 
-The club aims to handle information about junior members responsibly and limit access to authorised users.
+For more information, see the [Firebase Privacy and Security information](https://firebase.google.com/support/privacy/) and [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+
+5. Disclosure of Information
+
+Stingers Hub does not sell personal information or disclose it to third parties for commercial advertising.
+
+Member names, fixtures and lineups may be visible to users who have access to the relevant app features. Information may also be processed by Firebase, Cloudflare and their supporting infrastructure providers as necessary to operate the app.
+
+We do not intentionally disclose member information for purposes unrelated to club activities, except where required or authorised by law.
+
+6. Data Security
+
+Reasonable steps are taken to protect information stored and accessed through Stingers Hub from unauthorised access, alteration, disclosure or loss.
+
+Security depends on the app’s configuration, database access controls, authentication and the safeguards provided by its hosting and infrastructure services.
+
+No internet-connected service can guarantee absolute security.
+
+7. Data Retention and Deletion
+
+Information is retained for as long as reasonably necessary to support club activities and the operation of Stingers Hub.
+
+Where information is no longer needed, appropriate steps will be taken to delete or de-identify it, subject to any applicable recordkeeping obligations.
+
+Members may contact the club administrators to request access to, correction of or deletion of their personal information, where appropriate.
+
+8. Children’s Privacy
+
+Stingers Hub is intended to support participation in club volleyball activities. Where the app is used by members under 18, parents or guardians may contact the club administrators with questions about their information or requests concerning its handling.
+
+The app is not intended to collect additional personal information from children beyond what is necessary for its club-related functionality.
+
+9. Your Privacy Rights
+
+If you have questions about how your information is used, or would like to request access to or correction of information associated with your name, please contact the Brunswick Stingers club administrators.
+
+We will consider privacy requests in accordance with applicable privacy requirements.
+
+10. Changes to This Policy
+
+This Privacy Policy may be updated if the app’s functionality, data practices or applicable requirements change. The latest version will be made available to users.
+
+11. Contact
+
+For questions or requests regarding this Privacy Policy, please contact the Brunswick Stingers club administrators through the club’s usual communication channels.
+
+Brunswick Stingers – Stingers Hub
+
+Built for our club. Focused on volleyball. Respectful of your privacy.
