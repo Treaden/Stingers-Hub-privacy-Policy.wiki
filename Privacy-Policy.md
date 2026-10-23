@@ -1,87 +1,90 @@
-Stingers Hub Privacy Policy
+# Stingers Hub Privacy Policy
 
-Last updated: 21 October 2026
+**Last updated: 23 October 2026**
 
-1. About Stingers Hub
+Stingers Hub ("the app") is the members' app for Brunswick Stingers volleyball club ("we", "us", "our"). This policy explains what information the app collects, how it is used, and the choices you have. We have kept it in plain language.
 
-Stingers Hub is an app developed for the Brunswick Stingers volleyball club to help members stay informed about club activities, training sessions, tournaments, fixtures and team lineups.
+## Who the app is for
 
-We aim to minimise the personal information used by the app and use it only for purposes related to club participation and organisation.
+Stingers Hub is for Brunswick Stingers players, coaches and committee members. You need a club PIN to open it. It is not a public social network and has no advertising.
 
-2. Information Used by the App
+## Information we collect
 
-Stingers Hub uses the following information:
+**Information about club members, entered by club admins**
+- Player names, and optionally sex
+- Player status (active, injured or out)
+- Which squads a player belongs to, and their role (player, captain or coach) and position in each squad
+- Training and tournament schedules, fixtures and scores, and squad lineups
 
-* Full names to identify club members.
-* Training schedules to display upcoming training sessions.
-* Game and tournament information to display fixtures, schedules and relevant match details.
-* Team lineups to show player selections and team arrangements.
+**Information you provide in the app**
+- The player you choose as "I am" on your device
+- Your availability replies for events (available, maybe or not going), linked to the player you chose
+- Which club documents (the season handbook, code of conduct and player awards) you have marked as read. This stays on your phone only.
 
-Stingers Hub does not intentionally collect additional personal information such as home addresses, phone numbers, financial information or precise location data through its core features.
+**Information created automatically**
+- A random device identifier, created when you first open the app, used to recognise your device for notifications
+- A push notification token, so we can send you club news and schedule updates
+- The club PIN you enter, stored on your phone so you stay signed in. Admins' phones also store the admin code.
 
-3. How Information Is Used
+**What we do not collect**
+- Your location
+- Your contacts, photos, camera or microphone
+- Advertising identifiers or analytics about how you use the app
 
-Information is used exclusively to support the operation of Stingers Hub and Brunswick Stingers club activities.
+## How we use information
 
-This includes displaying member names, communicating training schedules, presenting upcoming fixtures and tournaments, and making team lineups available to relevant users.
+- To show you schedules, fixtures, scores, squads and club news
+- To record and show who is available for training and tournaments
+- To send notifications about new announcements and schedule changes
+- To let coaches and committee manage squads, events, lineups and announcements
+- To keep the app secure, by requiring the club PIN and admin code
 
-We do not use this information for targeted advertising, commercial profiling or selling personal information.
+We do not sell your information, and we do not use it for advertising.
 
-4. Data Storage and Service Providers
+## Notifications
 
-Stingers Hub uses third-party technology services to operate and store information:
+If you allow notifications, the app sends a notification token to our server. We use it only to deliver club announcements and schedule updates. Notifications are delivered through Apple's and Google's notification services, and through Expo's push notification service, which passes the message to them. You can turn notifications off at any time in your phone's settings.
 
-* Firebase (Google): Provides app-related backend functionality, where configured.
-* Cloudflare D1: Provides database storage for information used by the app.
+## Where information is stored and who handles it
 
-These providers process or store information as required to deliver their services. Depending on the services and configuration used, technical information such as IP addresses, request logs or diagnostic data may also be processed by the underlying platforms.
+Club data is stored on our server, which runs on Cloudflare (Cloudflare Workers and database). The app is built and delivered using Expo and the Apple App Store and Google Play. These services process information on our behalf to run the app. Some of them store data outside Australia.
 
-For more information, see the [Firebase Privacy and Security information](https://firebase.google.com/support/privacy/) and [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+## Who can see your information
 
-5. Disclosure of Information
+- All club members with the PIN can see squads, schedules, fixtures, scores, and announcements.
+- Players' names, squads, roles and positions are visible to other members.
+- Availability replies are visible to club members and coaches.
+- Only coaches and committee with the admin code can add or change club data, and post announcements.
 
-Stingers Hub does not sell personal information or disclose it to third parties for commercial advertising.
+We do not share your information with anyone outside the club, except the service providers described above, or where the law requires it.
 
-Member names, fixtures and lineups may be visible to users who have access to the relevant app features. Information may also be processed by Firebase, Cloudflare and their supporting infrastructure providers as necessary to operate the app.
+## How long we keep information
 
-We do not intentionally disclose member information for purposes unrelated to club activities, except where required or authorised by law.
+- Announcements are automatically deleted after about 6 months.
+- Player, event, fixture and attendance records are kept while they are needed to run the club's season. Admins can delete players, events and fixtures at any time.
+- Notification tokens are removed when they stop working, for example when the app is uninstalled.
+- Information stored on your phone (your chosen player, the PIN and read status) is removed when you uninstall the app or choose **Lock app** in your profile.
 
-6. Data Security
+## Your choices and rights
 
-Reasonable steps are taken to protect information stored and accessed through Stingers Hub from unauthorised access, alteration, disclosure or loss.
+- You can ask us to see, correct or delete the personal information we hold about you.
+- You can stop notifications in your phone's settings.
+- You can leave the app at any time by uninstalling it. To remove your details from the club's records, contact us using the details below.
 
-Security depends on the app’s configuration, database access controls, authentication and the safeguards provided by its hosting and infrastructure services.
+## Children and young people
 
-No internet-connected service can guarantee absolute security.
+The app is intended for club members. Player details are added by club admins as part of the club's membership. We do not knowingly collect information from anyone outside the club. If you think information about a young person has been added in error, contact us and we will remove it.
 
-7. Data Retention and Deletion
+## Security
 
-Information is retained for as long as reasonably necessary to support club activities and the operation of Stingers Hub.
+The app can only be opened with the club PIN, and changes to club data need an admin code. All communication between the app and our server uses encrypted connections. No system is completely secure, so please keep the PIN within the club.
 
-Where information is no longer needed, appropriate steps will be taken to delete or de-identify it, subject to any applicable recordkeeping obligations.
+## Changes to this policy
 
-Members may contact the club administrators to request access to, correction of or deletion of their personal information, where appropriate.
+We may update this policy from time to time. The "Last updated" date at the top shows when it last changed.
 
-8. Children’s Privacy
+## Contact us
 
-Stingers Hub is intended to support participation in club volleyball activities. Where the app is used by members under 18, parents or guardians may contact the club administrators with questions about their information or requests concerning its handling.
+If you have questions about this policy, or want to see, correct or delete your information, contact Brunswick Stingers at:
 
-The app is not intended to collect additional personal information from children beyond what is necessary for its club-related functionality.
-
-9. Your Privacy Rights
-
-If you have questions about how your information is used, or would like to request access to or correction of information associated with your name, please contact the Brunswick Stingers club administrators.
-
-We will consider privacy requests in accordance with applicable privacy requirements.
-
-10. Changes to This Policy
-
-This Privacy Policy may be updated if the app’s functionality, data practices or applicable requirements change. The latest version will be made available to users.
-
-11. Contact
-
-For questions or requests regarding this Privacy Policy, please contact the Brunswick Stingers club administrators through the club’s usual communication channels.
-
-Brunswick Stingers – Stingers Hub
-
-Built for our club. Focused on volleyball. Respectful of your privacy.
+**[YOUR CONTACT EMAIL]**
